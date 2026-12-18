@@ -1,0 +1,20 @@
+/* CSS Style */
+
+body {
+  background-color: whitesmoke;
+}
+  
+.navbar {
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navlinks ul {
+  display: flex;
+}
+
+.navlinks li {
+  padding: .5rem;
+}
