@@ -11,10 +11,18 @@ body {
   align-items: center;
 }
 
+.navbar img {
+  display: inline-flex;
+
 .navlinks ul {
   display: flex;
 }
 
 .navlinks li {
   padding: .5rem;
+  list-style: none;
+}
+
+.navlinks a {
+  color: black;
 }
