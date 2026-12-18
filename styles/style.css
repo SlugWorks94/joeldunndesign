@@ -16,10 +16,10 @@ body {
 
 .navlinks ul {
   display: flex;
+  gap: 1 rem;
 }
 
 .navlinks li {
-  padding: .5rem;
   list-style: none;
 }
 
